@@ -31,10 +31,11 @@ Blocks ads across the whole TV and gives you YouTube without ads.
 - Optional AdGuard DNS for a second layer of protection.
 
 ### YouTube without ads
+- **Works on its own.** YouTube ad blocking doesn't need the VPN, so you can use it even with protection turned off.
 - The official YouTube TV interface, with video ads, banner ads and promoted tiles removed before they load.
 - Sign in with your own Google account to keep your subscriptions, history and recommendations.
 - Remembers your account, so you don't get the "Who's watching?" screen every time.
-- Can open in place of YouTube when you press the YouTube button on your remote. This is optional.
+- **Keep using your usual YouTube.** Turn on the YouTube shortcut in Settings, and opening the TV's YouTube app or pressing the YouTube button on your remote opens the ad-free version instead.
 - A Watch Next row on the TV home screen.
 
 ### Built for TV
@@ -56,9 +57,9 @@ You can install it on any Android TV or Google TV device, including TVs, Chromec
 3. When Android asks, allow Downloader to **install unknown apps**.
 4. Select **Install**, then open **TvAdblock**.
 5. Follow the three setup steps:
-   - **Turn on protection.** Accept the VPN request. The VPN stays on your TV, and your traffic doesn't go anywhere else.
+   - **Turn on protection.** Accept the VPN request to block ads in every app. The VPN stays on your TV, and your traffic doesn't go anywhere else. You can skip this if you only want YouTube without ads.
    - **Sign in to YouTube.** This is optional.
-   - **Use the YouTube button.** This is optional.
+   - **Make the YouTube button ad-free.** In the Accessibility screen, select **TvAdblock – YouTube without ads** and turn it on. After that, your regular YouTube app and remote button open YouTube without ads.
 
 > **Note:** Because the app is installed outside the Play Store, Google Play Protect may show a warning. Select **More details → Install anyway** to continue.
 
@@ -96,7 +97,13 @@ Open TvAdblock, go to <b>Recently blocked</b>, and select the domain to allow it
 <details>
 <summary><b>Does it block ads in the regular YouTube app?</b></summary>
 
-The regular YouTube app gets its ads from the same servers as its videos, so no DNS blocker can remove them. Use the <b>YouTube · No Ads</b> screen in TvAdblock instead. You can set your remote's YouTube button to open it.
+Yes, once you turn on the YouTube shortcut. The regular YouTube app gets its ads from the same servers as its videos, so no DNS blocker can remove them there. With the shortcut on in Settings, opening the TV's YouTube app or pressing the YouTube button takes you to <b>YouTube · No Ads</b> instead, so you keep using YouTube the way you always do.
+</details>
+
+<details>
+<summary><b>Do I need the VPN for YouTube without ads?</b></summary>
+
+No. YouTube ad blocking works on its own, with or without the VPN. The VPN is only for blocking ads in other apps.
 </details>
 
 ---
